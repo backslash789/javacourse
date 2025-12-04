@@ -1,0 +1,25 @@
+# ===============
+# 作業系統/SourceTree 相關 (macOS)
+# ===============
+.DS_Store
+.metadata
+.lock
+
+# ===============
+# IDE 專案資料夾 (例如 VS Code, IntelliJ, Eclipse)
+# ===============
+.vscode/
+.idea/
+.project
+
+# ===============
+# 編譯或建構產生的檔案
+# ===============
+/bin
+/obj
+*.log
+
+# ===============
+# 您的 .lauches 檔案
+# ===============
+*.lauches
