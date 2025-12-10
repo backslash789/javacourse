@@ -11,13 +11,26 @@
 .vscode/
 .idea/
 .project
+.classpath      # Eclipse 的類別路徑設定檔
+*.iml           # IntelliJ 的模組設定檔
 
 # ===============
-# 編譯或建構產生的檔案
+# 編譯或建構產生的檔案 (Java 專案關鍵追加)
 # ===============
 /bin
 /obj
 *.log
+
+# Java 編譯核心產物
+*.class
+*.jar
+*.war
+*.bak
+
+# Maven/Gradle 建構輸出目錄
+/target/        # Maven 預設輸出目錄
+/build/         # Gradle 預設輸出目錄
+/out/           # 有時 IDE 會使用這個目錄
 
 # ===============
 # 您的 .lauches 檔案

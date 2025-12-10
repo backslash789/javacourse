@@ -9,12 +9,6 @@ public class AssignmentMain {
         // 1. 設定作業系統路徑
         String workDir = "D:" + File.separator;
 
-        // mac
-        String currentOS = System.getProperty("os.name").toLowerCase();
-        if (currentOS.indexOf("mac") >= 0) {
-            workDir = System.getProperty("user.home") + File.separator + "Downloads" + File.separator;
-        }
-
         String fullInputPath = workDir + sourceFileName;
 
         // 2. 輸出檔案命名邏輯 (避免覆蓋舊檔)
